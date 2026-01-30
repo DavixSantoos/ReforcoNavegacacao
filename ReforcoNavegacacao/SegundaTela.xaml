@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+              x:Class="ReforcoNavegacacao.SegundaTela">
+
+
+
+<ScrollView>
+    <VerticalStackLayout Padding="30,0" Spacing="25">
+        <Label Text="ffff" FontSize="Body" HorizontalOptions="Center"/>
+
+
+        <Button Text="Voltar" Clicked="OnVoltarClicked"/>
+
+    </VerticalStackLayout>
+</ScrollView>
+
+</ContentPage>
+
